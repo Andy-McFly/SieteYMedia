@@ -263,7 +263,7 @@ public class Modelo
 	//WEB Manual de usuario
 	public void webAyuda() 
 	{
-		String URL = "index.html";
+		String URL = "https://andy-mcfly.github.io/SieteYMedia-Ayuda.github.io/";
 		
 		if (java.awt.Desktop.isDesktopSupported())
 		{
