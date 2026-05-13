@@ -6,7 +6,7 @@ Implementación del clásico juego de cartas **Siete y Media** para hasta cuatro
 
 ---
 
-## 🖥️ Capturas de pantalla
+## Capturas de pantalla
 
 <table>
   <tr>
@@ -25,7 +25,7 @@ Implementación del clásico juego de cartas **Siete y Media** para hasta cuatro
 
 ---
 
-## 🎮 Reglas implementadas
+## Reglas implementadas
 
 - El objetivo es acercarse lo máximo posible a **7,5 puntos** sin pasarse
 - Las cartas numéricas (1–7) valen su número. Las figuras (J, Q, R) valen **0,5 puntos**
@@ -36,7 +36,7 @@ Implementación del clásico juego de cartas **Siete y Media** para hasta cuatro
 
 ---
 
-## ⚙️ Arquitectura MVC
+## Arquitectura MVC
 
 El proyecto aplica el patrón **Modelo-Vista-Controlador** de forma clara:
 
@@ -55,7 +55,7 @@ El mazo completo de **40 cartas** (4 palos × 10 valores) se representa como un 
 
 ---
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 | Tecnología | Uso |
 |-----------|-----|
@@ -66,7 +66,7 @@ El mazo completo de **40 cartas** (4 palos × 10 valores) se representa como un 
 
 ---
 
-## 📚 Aprendizajes clave
+## Aprendizajes clave
 
 - Implementación del patrón **MVC** en una aplicación de escritorio Java desde cero
 - Renderizado de **gráficos 2D** con `Graphics.drawImage` sobre un `Frame` AWT
